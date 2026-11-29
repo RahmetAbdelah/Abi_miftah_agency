@@ -55,7 +55,7 @@ img { display: block; max-width: 100%; }
 
 .hero { position: relative; min-height: 625px; display: flex; align-items: center; background: var(--deep-navy); color: white; overflow: hidden; }
 .hero-image, .hero-shade { position: absolute; inset: 0; }
-.hero-image { background: url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=90") center 43% / cover no-repeat; }
+.hero-image { background: url("/images/hero-handshake.jpg") center 43% / cover no-repeat; }
 .hero-shade { background: linear-gradient(90deg, rgba(5,34,58,.94) 0%, rgba(8,52,90,.82) 43%, rgba(8,52,90,.2) 100%); }
 [dir="rtl"] .hero-shade { background: linear-gradient(270deg, rgba(5,34,58,.94) 0%, rgba(8,52,90,.82) 43%, rgba(8,52,90,.2) 100%); }
 .hero-content { position: relative; z-index: 1; padding-block: 76px 138px; }
@@ -146,10 +146,10 @@ img { display: block; max-width: 100%; }
 .service-content a:hover { transform: rotate(45deg); }
 .service-card:not(.service-card-large) .service-content { padding-inline-end: 34px; }
 
-.testimonials-section { background: #fff; }
+.testimonials-section { background: linear-gradient(180deg, #f8fafb 0%, #fff 100%); }
 .testimonial-carousel { max-width: 960px; margin-inline: auto; }
 .testimonial-controls { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 14px; }
-.testimonial-note { margin: 0; color: #89949c; font-size: 9px; line-height: 1.65; }
+.testimonial-note { max-width: 720px; margin: 0; color: #687783; font-size: 11px; line-height: 1.7; }
 .testimonial-arrows { display: flex; gap: 7px; flex-shrink: 0; }
 .testimonial-arrows button { display: grid; place-items: center; width: 35px; height: 35px; color: var(--navy); background: white; border: 1px solid var(--line); border-radius: 50%; font-size: 22px; cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
 .testimonial-arrows button:hover:not(:disabled) { color: white; background: var(--navy); border-color: var(--navy); }
@@ -158,16 +158,17 @@ img { display: block; max-width: 100%; }
 .testimonial-track::-webkit-scrollbar { height: 6px; }
 .testimonial-track::-webkit-scrollbar-track { background: #f2f4f6; border-radius: 10px; }
 .testimonial-track::-webkit-scrollbar-thumb { background: #c9d4db; border-radius: 10px; }
-.testimonial-card { position: relative; flex: 0 0 calc(50% - 8px); min-height: 270px; padding: 31px 27px 24px; border: 1px solid var(--line); background: var(--pale); scroll-snap-align: center; scroll-snap-stop: always; }
-.testimonial-sample-label { display: inline-block; padding: 5px 8px; color: #805c37; background: #f2e7db; border-radius: 2px; font-size: 8px; font-weight: 700; }
-.testimonial-mark { position: absolute; inset-inline-end: 18px; top: 15px; color: #e7d4be; font: 64px Georgia, serif; line-height: 1; }
-.testimonial-stars { color: var(--gold); font-size: 13px; letter-spacing: .45em; }
-.testimonial-card blockquote { min-height: 78px; margin: 15px 0 24px; color: var(--deep-navy); font: 500 14px/1.8 "Manrope", "Noto Sans Ethiopic", "Noto Sans Arabic", sans-serif; }
-.testimonial-author { display: flex; align-items: center; gap: 10px; padding-top: 15px; border-top: 1px solid #e1e6e9; }
-.testimonial-avatar { display: grid; place-items: center; width: 33px; height: 33px; color: var(--deep-navy); background: #e5edf1; border-radius: 50%; font: 700 11px "Manrope", sans-serif; }
+.testimonial-card { position: relative; display: flex; flex-direction: column; flex: 0 0 calc(50% - 8px); min-height: 270px; padding: 27px 27px 22px; border: 1px solid #e3e9ed; border-radius: 8px; background: #fff; box-shadow: 0 10px 28px rgba(8,52,90,.055); scroll-snap-align: center; scroll-snap-stop: always; transition: transform .2s ease, box-shadow .2s ease; }
+.testimonial-card:hover { transform: translateY(-3px); box-shadow: 0 15px 34px rgba(8,52,90,.09); }
+.testimonial-sample-label { display: inline-flex; align-self: flex-start; align-items: center; gap: 7px; max-width: calc(100% - 40px); padding: 6px 9px; color: #725334; background: #f8f1e9; border: 1px solid #eee2d3; border-radius: 20px; font-size: 9px; font-weight: 700; line-height: 1.45; }
+.testimonial-sample-label::before { content: ""; width: 6px; height: 6px; flex: 0 0 6px; border-radius: 50%; background: var(--gold); }
+.testimonial-mark { position: absolute; inset-inline-end: 22px; top: 18px; color: #eadccf; font: 58px Georgia, serif; line-height: 1; }
+.testimonial-card blockquote { flex: 1; margin: 23px 0 22px; color: var(--deep-navy); font: 500 15px/1.85 "Manrope", "Noto Sans Ethiopic", "Noto Sans Arabic", sans-serif; }
+.testimonial-author { display: flex; align-items: center; gap: 11px; padding-top: 16px; border-top: 1px solid #e8edef; }
+.testimonial-avatar { display: grid; place-items: center; width: 37px; height: 37px; color: var(--navy); background: #edf3f6; border: 1px solid #e1eaef; border-radius: 50%; font: 700 22px Georgia, serif; }
 .testimonial-author div { display: grid; gap: 3px; }
-.testimonial-author strong { color: var(--deep-navy); font-size: 10px; }
-.testimonial-author div > span { color: var(--muted); font-size: 8px; }
+.testimonial-author strong { color: var(--deep-navy); font-size: 11px; }
+.testimonial-author div > span { color: var(--muted); font-size: 9px; }
 .testimonial-pagination { display: flex; justify-content: center; gap: 7px; margin-top: 15px; }
 .testimonial-pagination button { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 10px; background: #d3dce2; cursor: pointer; transition: width .2s ease, background .2s ease; }
 .testimonial-pagination button.is-active { width: 23px; background: var(--gold); }
@@ -218,7 +219,7 @@ img { display: block; max-width: 100%; }
 .aside-line { position: absolute; bottom: 24px; inset-inline-start: 28px; width: 40px; height: 2px; background: var(--gold); }
 
 .training-section { display: grid; grid-template-columns: 1fr 1fr; min-height: 550px; background: var(--deep-navy); }
-.training-photo { position: relative; min-height: 520px; background: url("https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=85") center / cover no-repeat; }
+.training-photo { position: relative; min-height: 520px; background: url("/images/training-office.png") center 35% / cover no-repeat; }
 .training-photo::after { position: absolute; content: ""; inset: 0; background: linear-gradient(0deg, rgba(7,39,66,.66), transparent 58%); }
 .training-photo-label { position: absolute; z-index: 1; inset-inline-start: max(30px, calc((100vw - var(--container)) / 2)); bottom: 30px; display: flex; align-items: center; gap: 10px; color: white; font-size: 11px; }
 .training-label-icon { color: var(--gold); font-size: 20px; }

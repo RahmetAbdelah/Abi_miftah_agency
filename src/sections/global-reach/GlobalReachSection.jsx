@@ -16,7 +16,7 @@ export default function GlobalReachSection({ content }) {
           </div>
         </div>
         <div className="map-card">
-          <img src="https://images.unsplash.com/photo-1524666041070-9fc1b0112e8d?auto=format&fit=crop&w=1100&q=85" alt={content.global.imageAlt} loading="lazy" />
+          <img src="/images/world-map.png" alt={content.global.imageAlt} loading="lazy" />
           <div className="map-shade" />
           <div className="map-origin"><span className="map-point" /><span>{content.global.origin}</span></div>
           <div className="map-destinations">

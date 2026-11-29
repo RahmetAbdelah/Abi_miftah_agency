@@ -40,10 +40,9 @@ export default function TestimonialsSection({ content }) {
               <article className="testimonial-card" key={`${person}-${index}`}>
                 <span className="testimonial-sample-label">{label}</span>
                 <span className="testimonial-mark" aria-hidden="true">“</span>
-                <span className="testimonial-stars" aria-hidden="true">✦ ✦ ✦</span>
                 <blockquote>{quote}</blockquote>
                 <div className="testimonial-author">
-                  <span className="testimonial-avatar" aria-hidden="true">{index + 1}</span>
+                  <span className="testimonial-avatar" aria-hidden="true">“</span>
                   <div><strong>{person}</strong><span>{label}</span></div>
                 </div>
               </article>

@@ -9,7 +9,7 @@ export default function AboutSection({ content }) {
       <div className="container">
         <div className="about-intro">
           <div className="about-photo-wrap">
-            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt={content.about.imageAlt} loading="lazy" />
+            <img src="/images/office-team.png" alt={content.about.imageAlt} loading="lazy" />
             <div className="photo-caption"><span className="caption-dot" />{content.about.years} <strong>2004</strong></div>
           </div>
           <div className="about-copy">
