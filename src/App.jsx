@@ -29,10 +29,10 @@ export default function App() {
     document.documentElement.lang = content.language;
     document.documentElement.dir = content.direction;
     document.title = language === "ar"
-      ? "أبي مفتاح | توظيف عالمي أخلاقي"
+      ? "شركة أبي مفتاح للقوى العاملة | توظيف عالمي أخلاقي"
       : language === "am"
         ? "አቢ ሚፍታህ | ሥነ ምግባራዊ ዓለም አቀፍ ቅጥር"
-        : "Abi Miftah | Ethical Global Recruitment";
+        : "Abi Miftah Manpower Company | Ethical Global Recruitment";
     try {
       window.localStorage.setItem("abi-miftah-language", language);
     } catch {
