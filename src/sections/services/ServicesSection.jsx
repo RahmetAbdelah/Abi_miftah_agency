@@ -2,13 +2,13 @@ import React from "react";
 import SectionHeading from "../../components/ui/SectionHeading.jsx";
 
 const serviceImages = [
-  "/images/housemaid.jpg",
-  "/images/nanny.jpg",
-  "/images/caregiver.jpg",
-  "/images/cook.jpg",
-  "/images/couple.jpg",
+  "/images/service-housekeeping.jpg",
+  "/images/service-childcare.jpg",
+  "/images/service-caregiver.jpg",
+  "/images/service-cook.jpg",
+  "/images/service-employer.jpg",
   "/images/transportation.png",
-  "/images/general-labor.jpg",
+  "/images/service-worker.jpg",
 ];
 
 export default function ServicesSection({ content }) {

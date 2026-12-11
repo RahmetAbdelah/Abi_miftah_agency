@@ -55,7 +55,7 @@ img { display: block; max-width: 100%; }
 
 .hero { position: relative; min-height: 625px; display: flex; align-items: center; background: var(--deep-navy); color: white; overflow: hidden; }
 .hero-image, .hero-shade { position: absolute; inset: 0; }
-.hero-image { background: url("/images/airport.jpg") center 43% / cover no-repeat; }
+.hero-image { background: url("/images/hero-recruitment.jpg") center 43% / cover no-repeat; }
 .hero-shade { background: linear-gradient(90deg, rgba(5,34,58,.94) 0%, rgba(8,52,90,.82) 43%, rgba(8,52,90,.2) 100%); }
 [dir="rtl"] .hero-shade { background: linear-gradient(270deg, rgba(5,34,58,.94) 0%, rgba(8,52,90,.82) 43%, rgba(8,52,90,.2) 100%); }
 .hero-content { position: relative; z-index: 1; padding-block: 76px 138px; }
@@ -219,7 +219,7 @@ img { display: block; max-width: 100%; }
 .aside-line { position: absolute; bottom: 24px; inset-inline-start: 28px; width: 40px; height: 2px; background: var(--gold); }
 
 .training-section { display: grid; grid-template-columns: 1fr 1fr; min-height: 550px; background: var(--deep-navy); }
-.training-photo { position: relative; min-height: 520px; background: url("/images/training-page-high.jpg") center 35% / cover no-repeat; }
+.training-photo { position: relative; min-height: 520px; background: url("/images/training-session.jpg") center 35% / cover no-repeat; }
 .training-photo::after { position: absolute; content: ""; inset: 0; background: linear-gradient(0deg, rgba(7,39,66,.66), transparent 58%); }
 .training-photo-label { position: absolute; z-index: 1; inset-inline-start: max(30px, calc((100vw - var(--container)) / 2)); bottom: 30px; display: flex; align-items: center; gap: 10px; color: white; font-size: 11px; }
 .training-label-icon { color: var(--gold); font-size: 20px; }

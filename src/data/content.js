@@ -15,7 +15,7 @@ const content = {
       experience: "Years of experience",
       deployments: "Successful deployments",
       license: "Licensed by the Ministry of Labor and Skills",
-      imageAlt: "A diverse professional team collaborating in a modern office",
+      imageAlt: "An employer and worker greeting one another with a handshake",
     },
     about: {
       eyebrow: "A PARTNER YOU CAN TRUST",
@@ -38,7 +38,7 @@ const content = {
       ],
       quote: "“Integrity and responsibility guide our work. We believe that connecting people with the right opportunity can help build a more sustainable future for everyone.”",
       quoteBy: "Leadership team",
-      imageAlt: "Colleagues discussing work together around an office table",
+      imageAlt: "Colleagues celebrating a successful meeting at the office",
     },
     services: {
       eyebrow: "WHAT WE DO",
@@ -56,7 +56,7 @@ const content = {
       labels: ["Household", "Childcare", "Care", "Hospitality", "Driving", "Business"],
       imageAlts: [
         "A housekeeper mopping the floor in a bright modern living room",
-        "A caregiver holding and comforting a baby at home",
+        "Children playing together in a childcare setting",
         "A caregiver assisting an older adult at home",
         "A cook preparing food in a professional kitchen",
         "An employer and candidate shaking hands during a recruitment meeting",
@@ -128,7 +128,7 @@ const content = {
         "Workplace conduct and conflict handling",
         "Gulf traditions and values",
       ],
-      imageAlt: "A group of learners attending a workplace training session",
+      imageAlt: "Learners taking part in a classroom training session",
       imageLabel: "Practical skills · Cultural awareness · Workplace readiness",
     },
     trust: {
@@ -194,7 +194,7 @@ const content = {
       experience: "የሥራ ልምድ ዓመታት",
       deployments: "በስኬት የተሰማሩ ሠራተኞች",
       license: "በሠራተኛና ክህሎት ሚኒስቴር ፈቃድ የተሰጠው",
-      imageAlt: "በዘመናዊ ቢሮ ውስጥ በጋራ የሚሠራ የባለሙያዎች ቡድን",
+      imageAlt: "አሠሪና ሠራተኛ በእጅ በመጨባበጥ ሰላምታ ሲለዋወጡ",
     },
     about: {
       eyebrow: "የሚታመን አጋር",
@@ -217,7 +217,7 @@ const content = {
       ],
       quote: "“ታማኝነትና ኃላፊነት ሥራችንን ይመራሉ። ሰዎችን ከትክክለኛው ዕድል ጋር ማገናኘት ለሁሉም ዘላቂ የወደፊት ሕይወት ይገነባል ብለን እናምናለን።”",
       quoteBy: "የኤጀንሲው አመራር",
-      imageAlt: "ባልደረቦች በቢሮ ጠረጴዛ ዙሪያ ሥራን ሲወያዩ",
+      imageAlt: "ባልደረቦች በቢሮ ውስጥ የተሳካ ስብሰባን ሲያከብሩ",
     },
     services: {
       eyebrow: "አገልግሎቶቻችን",
@@ -235,7 +235,7 @@ const content = {
       labels: ["የቤት ሥራ", "የሕፃናት እንክብካቤ", "እንክብካቤ", "ሆስፒታሊቲ", "መንዳት", "ንግድ"],
       imageAlts: [
         "የቤት ሠራተኛ በብሩህ ዘመናዊ ሳሎን ውስጥ ወለሉን ሲያጸዳ",
-        "ተንከባካቢ በቤት ውስጥ ሕፃንን ይዞ ሲያጽናና",
+        "ልጆች በሕፃናት እንክብካቤ ቦታ አብረው ሲጫወቱ",
         "ተንከባካቢ አረጋዊን በቤት ውስጥ ሲረዳ",
         "ምግብ አዘጋጅ በሙያዊ ወጥ ቤት ውስጥ ምግብ ሲያዘጋጅ",
         "ቀጣሪና እጩ በቅጥር ውይይት ወቅት እጅ ሲጨባበጡ",
@@ -307,7 +307,7 @@ const content = {
         "የሥራ ቦታ ባህሪና ግጭት አፈታት",
         "የባሕረ ሰላጤ ወጎችና እሴቶች",
       ],
-      imageAlt: "የሥራ ቦታ ሥልጠና የሚከታተሉ ተማሪዎች",
+      imageAlt: "ተማሪዎች በክፍል ውስጥ በሥልጠና ሲሳተፉ",
       imageLabel: "ተግባራዊ ክህሎት · የባህል ግንዛቤ · ለሥራ ዝግጁነት",
     },
     trust: {
@@ -373,7 +373,7 @@ const content = {
       experience: "عاماً من الخبرة",
       deployments: "عملية توظيف ناجحة",
       license: "مرخصة من وزارة العمل والمهارات",
-      imageAlt: "فريق مهني متنوع يتعاون في مكتب حديث",
+      imageAlt: "صاحب عمل وعامل يتبادلان التحية بالمصافحة",
     },
     about: {
       eyebrow: "شريك جدير بالثقة",
@@ -396,7 +396,7 @@ const content = {
       ],
       quote: "«النزاهة والمسؤولية توجهان عملنا. ونؤمن بأن ربط الأشخاص بالفرصة المناسبة يسهم في بناء مستقبل أكثر استدامة للجميع.»",
       quoteBy: "إدارة الوكالة",
-      imageAlt: "زملاء يناقشون العمل حول طاولة في المكتب",
+      imageAlt: "زملاء يحتفلون بنجاح اجتماع في المكتب",
     },
     services: {
       eyebrow: "ما نقدمه",
@@ -414,7 +414,7 @@ const content = {
       labels: ["المنزل", "رعاية الأطفال", "الرعاية", "الضيافة", "القيادة", "الأعمال"],
       imageAlts: [
         "عاملة منزلية تنظف أرضية غرفة معيشة عصرية ومشرقة",
-        "مقدمة رعاية تحمل رضيعاً وتهدئه في المنزل",
+        "أطفال يلعبون معاً في مكان مخصص لرعاية الأطفال",
         "مقدم رعاية يساعد شخصاً مسناً في المنزل",
         "طاهٍ يحضر الطعام في مطبخ مهني",
         "صاحب عمل ومرشح يتصافحان خلال اجتماع توظيف",
@@ -486,7 +486,7 @@ const content = {
         "السلوك في مكان العمل ومعالجة الخلافات",
         "تقاليد الخليج وقيمه",
       ],
-      imageAlt: "مجموعة من المتدربين تحضر جلسة تدريب مهني",
+      imageAlt: "متعلمين يشاركون في جلسة تدريب داخل فصل دراسي",
       imageLabel: "مهارات عملية · وعي ثقافي · استعداد للعمل",
     },
     trust: {
